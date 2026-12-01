@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DXN Body</string>
+    <string name="app_full_name">DXN BODY – Explora tu cuerpo, descubre el bienestar</string>
+    <string name="tagline">Conoce tu cuerpo, descubre el bienestar</string>
+    <string name="cd_logo_dxn">Logotipo oficial de DXN</string>
+    <string name="cd_logo_confluencia">Logotipo de Confluencia de Liderazgo</string>
+</resources>

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-01",
+  "whatsappNumber": "",
+  "products": [
+    {
+      "code": "dxn-spirulina",
+      "name": "Spirulina",
+      "category": "Suplementos alimenticios",
+      "mainIngredients": "COPIAR DE LA ETIQUETA OFICIAL",
+      "description": "COPIAR DE LA DOCUMENTACIÓN OFICIAL",
+      "nutritionInfo": "COPIAR DE LA TABLA NUTRICIONAL DE LA ETIQUETA",
+      "presentation": "COPIAR DE LA ETIQUETA (p. ej. contenido neto)",
+      "usage": "COPIAR TEXTUALMENTE EL MODO DE CONSUMO DE LA ETIQUETA",
+      "warnings": "COPIAR LAS ADVERTENCIAS DE LA ETIQUETA",
+      "sanitaryRegistry": "N.º DE REGISTRO SANITARIO",
+      "imageUrl": "https://ejemplo.com/fotos/spirulina.jpg",
+      "infoUrl": "",
+      "source": "Etiqueta oficial DXN Perú, lote revisado el 01/12/2026",
+      "verified": true,
+      "active": true,
+      "links": [
+        { "type": "system", "id": "digestive", "basis": "FUNDAMENTO VERIFICABLE (p. ej. ingrediente declarado en la etiqueta y su aporte nutricional)" }
+      ]
+    }
+  ],
+  "institutional": [
+    {
+      "key": "dxn_institutional",
+      "section": "dxn",
+      "title": "Información institucional",
+      "body": "Datos oficiales de DXN Perú…",
+      "order": 4
+    }
+  ]
+}
