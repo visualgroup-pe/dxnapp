@@ -258,11 +258,16 @@ fun VerificationBadge(verified: Boolean, modifier: Modifier = Modifier) {
 @Composable
 fun ProductImage(product: ProductEntity, modifier: Modifier = Modifier, rounded: Dp = 16.dp) {
     val shape = RoundedCornerShape(rounded)
-    Box(modifier.clip(shape)) {
+    Box(
+        modifier.clip(shape).then(
+            if (product.imageUri.isNotBlank()) Modifier.background(Brush.radialGradient(listOf(Color.White, Color(0xFFE9ECF6))))
+            else Modifier,
+        ),
+    ) {
         if (product.imageUri.isNotBlank()) {
             SubcomposeAsyncImage(
                 model = product.imageUri, contentDescription = "Fotografía de ${product.name}",
-                contentScale = ContentScale.Crop, modifier = Modifier.fillMaxSize(),
+                contentScale = ContentScale.Fit, modifier = Modifier.fillMaxSize(),
                 loading = { ProductPlaceholder(product.name) }, error = { ProductPlaceholder(product.name) },
             )
         } else ProductPlaceholder(product.name)

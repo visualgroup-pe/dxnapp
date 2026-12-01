@@ -83,6 +83,10 @@ interface ProductDao {
     @Upsert
     suspend fun upsert(p: ProductEntity): Long
 
+    /** Asigna una foto solo si el producto aún no tiene una (no sobrescribe las del administrador). */
+    @Query("UPDATE products SET imageUri = :uri WHERE code = :code AND imageUri = ''")
+    suspend fun setDefaultImage(code: String, uri: String)
+
     @Query("DELETE FROM products WHERE id = :id")
     suspend fun delete(id: Long)
 

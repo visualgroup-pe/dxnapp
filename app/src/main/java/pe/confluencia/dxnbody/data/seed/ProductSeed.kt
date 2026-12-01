@@ -18,7 +18,15 @@ object ProductSeed {
     private const val DRAFT =
         "Borrador inicial: ingrediente indicado según la denominación comercial. Verificar con la etiqueta oficial de DXN Perú."
 
-    val all = listOf(
+    /** Fotografías referenciales incluidas en la app (assets/products). */
+    const val ASSET_PREFIX = "file:///android_asset/products/"
+    val DEFAULT_IMAGES: Map<String, String> = listOf(
+        "dxn-reishi-gano", "dxn-lingzhi-coffee-3in1", "dxn-spirulina", "dxn-ganozhi-toothpaste",
+    ).associateWith { "$ASSET_PREFIX$it.webp" }
+
+    val all get() = baseProducts.map { p -> DEFAULT_IMAGES[p.code]?.let { p.copy(imageUri = it) } ?: p }
+
+    private val baseProducts = listOf(
         ProductEntity(code = "dxn-reishi-gano", name = "Reishi Gano (RG)", category = "Suplementos alimenticios",
             mainIngredients = "Ganoderma lucidum", source = DRAFT),
         ProductEntity(code = "dxn-ganocelium", name = "Ganocelium (GL)", category = "Suplementos alimenticios",

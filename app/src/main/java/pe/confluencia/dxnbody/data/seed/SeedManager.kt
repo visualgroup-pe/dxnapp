@@ -22,6 +22,7 @@ class SeedManager(private val db: AppDatabase, private val settings: SettingsRep
         if (content.institutionalCount() == 0) content.upsertInstitutional(InstitutionalSeed.all)
         val products = db.productDao()
         if (products.count() == 0) ProductSeed.all.forEach { products.insert(it) }
+        ProductSeed.DEFAULT_IMAGES.forEach { (code, uri) -> products.setDefaultImage(code, uri) }
     }
 
     companion object { const val CONTENT_VERSION = 1 }

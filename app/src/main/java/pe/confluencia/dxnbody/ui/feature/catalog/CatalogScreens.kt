@@ -170,6 +170,11 @@ fun ProductDetailScreen(onBack: () -> Unit, openOrgan: (String) -> Unit, openSys
         LazyColumn(Modifier.fillMaxSize().padding(padding), contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp)) {
             item {
                 ProductImage(p, Modifier.fillMaxWidth().aspectRatio(1.25f), rounded = 28.dp)
+                if (p.imageUri.startsWith(pe.confluencia.dxnbody.data.seed.ProductSeed.ASSET_PREFIX)) Text(
+                    "Imagen referencial. El envase puede variar según el país o el lote.",
+                    style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.outline,
+                    modifier = Modifier.padding(top = 6.dp),
+                )
                 Spacer(Modifier.height(16.dp))
                 if (p.category.isNotBlank()) Tag(p.category, color = MaterialTheme.colorScheme.secondary)
                 Spacer(Modifier.height(8.dp))

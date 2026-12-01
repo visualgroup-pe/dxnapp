@@ -39,3 +39,13 @@ información nutricional ni relaciones con órganos: deben completarse con la et
   nunca como tratamiento.
 - Haga revisar los textos comerciales por una persona con conocimiento de la normativa peruana de publicidad
   de alimentos/suplementos y protección al consumidor antes de publicar la app.
+
+## Fotografías incluidas
+La app trae fotos **referenciales** de 4 productos (Reishi Gano, Lingzhi Coffee 3 en 1, Spirulina y Pasta dental
+Ganozhi), tomadas de pngwing.com, sin fondo y optimizadas (`app/src/main/assets/products/`). Se muestran con la
+nota «Imagen referencial» y solo se aplican a productos que no tengan una foto propia; cualquier foto subida
+desde el panel las reemplaza. Se recomienda sustituirlas por fotografías oficiales de DXN Perú: las imágenes de
+pngwing provienen de terceros y su licencia de uso no está garantizada para fines comerciales.
+
+En `docs/imagenes-productos/` hay más imágenes de productos DXN que aún no están en el catálogo
+(Lingzhi Black Coffee, Cream Coffee, Vita Café, aceite de masaje Gano) para usarlas si se agregan.
